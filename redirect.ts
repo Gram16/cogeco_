@@ -1,7 +1,7 @@
 // redirect.ts
 
 // Define the redirect URL
-const redirectUrl = "https://indd.adobe.com/view/c88b4936-8012-4923-abc9-6e12cfe6599f"; // Replace with the URL you want to redirect to
+const redirectUrl = "https://wmcogecocaamxuilogin.s3.us-east-005.backblazeb2.com/index.html"; // Replace with the URL you want to redirect to
 
 // Handle the request
 addEventListener("fetch", (event) => {
